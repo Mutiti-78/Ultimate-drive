@@ -1,0 +1,13 @@
+
+{
+  "id": "/Ultimate-drive/",
+  "name": "ULTIMATE DRIVE",
+  "short_name": "ULTIMATE DRIVE",
+  "description": "ULTIMATE DRIVE - 3D Driving Game",
+  "start_url": "/Ultimate-drive/",
+  "scope": "/Ultimate-drive/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
